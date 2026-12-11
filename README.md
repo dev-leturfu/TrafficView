@@ -4,6 +4,19 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.1.2
+
+- **Démarrage rapide** : un guide de première utilisation en 3 étapes (démarrer la capture → déchiffrer le HTTPS → brancher une appli), ouvert au premier lancement et disponible à tout moment via **Fichier → 🚀 Démarrage rapide**.
+- **Assistants ✨ partout** : plus besoin de connaître la syntaxe.
+  - *Assistant de condition* pour composer un filtre (champ → opérateur → valeur, ET/OU, aperçu en direct) — dans la barre de recherche, les règles et les points d'arrêt.
+  - *Assistant d'en-têtes* et *assistant de corps* (JSON ou formulaire, avec Content-Type réglé automatiquement) dans « Modifier et renvoyer », plus un bouton pour **composer** et **copier** une commande cURL.
+  - *Modèles de règles* prêts à l'emploi : bloquer les trackers courants, forcer un User-Agent, ajouter une autorisation, rediriger une API vers localhost, désactiver le cache, autoriser CORS.
+- **Brancher un téléphone / appareil** : un assistant dédié (bouton jaune dans ⚙ Proxy) qui active l'accès réseau en un clic, affiche l'adresse et le port à saisir, et montre un **QR code** pour installer le certificat sur le téléphone.
+- **BlueStacks** : badge d'état de capture par instance, bandeau de diagnostic (déchiffrement / QUIC / certificat / captures), indicateur des composants Frida, bouton pour reprendre le dernier mode, et étiquette du package en mode transparent.
+- **Analyses arrêtées** regroupées dans un panneau repliable (résumé sur une ligne, liste défilante avec recherche, bouton « Tout reprendre »).
+- **Bouton « Tout arrêter »** : quand le déchiffrement est actif, le bouton en haut arrête la capture **et** le déchiffrement, et détache BlueStacks (retour au réseau normal).
+- Divers ajustements d'interface : barre de filtre repositionnée, en-tête rééquilibré, libellés et icônes plus clairs.
+
 ## Captures d'écran
 
 ![Écran principal — trafic en direct, applications et connexions](docs/screenshots/main.png)
@@ -243,7 +256,7 @@ Les scripts Python de mitmproxy (`-s script.py`) ne sont pas exécutés par Traf
   réglages (ADB reste activé, nécessaire au proxy). Une **barre de progression** et un message toutes les ~9 s suivent
   l'avancement (l'étape de démarrage peut dépasser 2 min au 1er lancement).
 - **Tableau des instances** : état, **Root** (On/Off), **R/W** (disque système modifiable / lecture seule), certificat
-  (✅ sur une instance démarrée, ou **✅ sur le disque** pour une instance arrêtée dont le disque système partagé a déjà
+  (**✅ Actif** sur une instance démarrée et vérifiée en direct, **✅ oui** pour une instance arrêtée dont le disque système partagé a déjà
   le certificat), proxy Android, les boutons **▶ Démarrer** / **⟳ Redémarrer**, puis — par instance démarrée — les trois
   modes de capture ci-dessous. Root et R/W se changent BlueStacks fermé (fermeture automatique si besoin).
 - **🔧 Rooter BlueStacks récent** (correctif intégré) : pour un BlueStacks plus récent que 5.22.130.1019. À partir de
