@@ -4,17 +4,21 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Lancer
+## Captures d'écran
 
-`publish\TrafficView.exe` : Windows demande l'autorisation administrateur (obligatoire pour capturer les paquets).
+![Écran principal — trafic en direct, applications et connexions](docs/screenshots/main.png)
 
-Recompiler :
+![Toutes les requêtes HTTPS déchiffrées](docs/screenshots/requests.png)
 
-```
-dotnet publish -c Release -o publish
-```
+![Assistant BlueStacks — certificat, root et modes de capture](docs/screenshots/bluestacks.png)
 
-Prérequis : Windows 10/11 64 bits et WebView2 Runtime (déjà présent sur Windows 11). Rien d'autre à installer : `publish\TrafficView.exe` est un exe unique et autonome (.NET 10 est inclus dedans).
+## Installer et lancer
+
+Téléchargez **`TrafficView.exe`** depuis la [dernière release](https://github.com/dev-leturfu/TrafficView/releases/latest) et lancez-le : Windows demande l'autorisation administrateur (obligatoire pour capturer les paquets).
+
+Prérequis : Windows 10/11 64 bits et WebView2 Runtime (déjà présent sur Windows 11). Rien d'autre à installer : `TrafficView.exe` est un exe unique et autonome (.NET 10 est inclus dedans).
+
+**Mises à jour** : TrafficView vérifie tout seul les nouvelles versions (10 s après le lancement, puis une fois par jour). Vous pouvez aussi la demander d'un clic sur le numéro de version en bas de la fenêtre, ou via le menu de l'icône dans la zone de notification. La mise à jour est téléchargée, vérifiée (SHA-256) puis installée automatiquement, après votre accord.
 
 ## Aide intégrée (bulle « ? » ou F1)
 
