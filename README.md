@@ -4,6 +4,13 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.2.0
+
+- **Moins de connexions « Inconnu »** : les connexions très courtes (quelques millisecondes) sont maintenant rattachées au bon programme, grâce au journal réseau de Windows. Celles qui restent inconnues sont réessayées pendant 30 secondes.
+- **Trafic local (127.0.0.1)** : les échanges entre programmes du même PC (serveurs de développement, API locales, adb, BlueStacks…) sont capturés eux aussi, sous l'appli qui ouvre la connexion. Filtre `ip:127.0.0.1` pour ne voir qu'eux ; réglage dans **Outils → Réseau**.
+- **Icône de mise à jour** dans l'en-tête, avec la version installée : un clic ouvre un panneau qui recherche la dernière version, montre ses nouveautés et l'installe (téléchargement vérifié, progression, annulation possible). Une pastille verte signale une nouvelle version.
+- **Correction** : TrafficView pouvait se figer (« ne répond pas ») peu après le lancement, notamment en cliquant sur la recherche de mise à jour.
+
 ## Nouveautés 1.1.2
 
 - **Démarrage rapide** : un guide de première utilisation en 3 étapes (démarrer la capture → déchiffrer le HTTPS → brancher une appli), ouvert au premier lancement et disponible à tout moment via **Fichier → 🚀 Démarrage rapide**.
