@@ -32,6 +32,8 @@ Voir en direct ce que chaque application de Windows envoie et reçoit sur Intern
 
 ![Assistant BlueStacks — certificat, root et modes de capture](docs/screenshots/bluestacks.png)
 
+![Mise à jour en un clic depuis l'en-tête — nouveautés, installer et redémarrer](docs/screenshots/update.png)
+
 ## Installer et lancer
 
 Téléchargez **`TrafficView.exe`** depuis la [dernière release](https://github.com/dev-leturfu/TrafficView/releases/latest) et lancez-le : Windows demande l'autorisation administrateur (obligatoire pour capturer les paquets).
