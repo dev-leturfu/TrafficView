@@ -4,6 +4,10 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.5
+
+- **Firefox : les sites refusés sont réessayés** : « Déchiffrer Firefox » efface la liste « ne pas déchiffrer », donc un site refusé avant que Firefox soit prêt est de nouveau déchiffré.
+
 ## Nouveautés 1.3.4
 
 - **Déchiffrement de Firefox plus fiable** : le réglage de Firefox n'est plus perdu s'il était ouvert au moment de l'activation, et le bouton « Firefox ✓ » reflète maintenant le vrai état.
