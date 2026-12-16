@@ -4,6 +4,11 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.2
+
+- **Déchiffrer Firefox dans BlueStacks** : TrafficView peut maintenant lire le trafic HTTPS de **Firefox** sur une instance Android. Les navigateurs vérifient le certificat dans leur propre moteur ; Firefox est le seul à pouvoir y faire confiance de façon **durable**. L'assistant l'explique (seul Firefox, pas Chrome), propose de **télécharger et installer Firefox** si besoin, puis un bouton **« Déchiffrer Firefox »** fait le reste — ensuite le proxy Android classique suffit.
+- **Fiabilité** : plus de risque de laisser Windows sans Internet à la fermeture, vraie version dans l'export HAR, interception Frida plus robuste.
+
 ## Nouveautés 1.3.1
 
 - **Sessions** : une session rouverte garde les requêtes **épinglées ★** et leurs notes.
