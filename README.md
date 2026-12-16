@@ -4,6 +4,11 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.6
+
+- **Firefox : le réglage ne « saute » plus** : le bouton « Déchiffrer Firefox » écrivait le réglage de façon malformée, et Firefox le perdait au redémarrage. C'est corrigé, le réglage tient dans la durée.
+- **Consignes plus claires** : après « Déchiffrer Firefox », pensez à fermer complètement Firefox puis à le rouvrir (il ne lit le réglage qu'au démarrage).
+
 ## Nouveautés 1.3.5
 
 - **Firefox : les sites refusés sont réessayés** : « Déchiffrer Firefox » efface la liste « ne pas déchiffrer », donc un site refusé avant que Firefox soit prêt est de nouveau déchiffré.
