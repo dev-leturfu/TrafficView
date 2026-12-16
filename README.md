@@ -4,6 +4,14 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.1
+
+- **Sessions** : une session rouverte garde les requêtes **épinglées ★** et leurs notes.
+- **Accents** : les sites plus anciens (ISO-8859-1 / Windows-1252) s'affichent correctement au lieu de « caf� », et les adresses encodées (`nom=d%C3%A9mo`) sont décodées à l'écran.
+- **Clavier** : la touche Tab reste dans la fenêtre ouverte, le panneau de détail fermé ne capte plus le focus.
+- **BlueStacks / Frida** : interception plus fiable et journal lisible.
+- **Corrections** : téléchargement d'une mise à jour annulée, axe du graphique vide, « Modifier et renvoyer » avec un accent, détail d'un WebSocket, restauration du proxy Windows à la fermeture.
+
 ## Nouveautés 1.3.0
 
 - **Nouvelles sources** : import d'un fichier **PCAP / PCAPNG**, réception des flux **IPFIX / NetFlow** d'un routeur, et choix de la **carte réseau** à écouter.
@@ -177,7 +185,7 @@ Fiddler ou mitmproxy :
    vrai serveur (dont le certificat est vérifié normalement).
 
 Arrêter le déchiffrement (ou fermer TrafficView) remet le proxy Windows comme avant. Si TrafficView a planté, c'est
-fait au démarrage suivant. Le lien « Arrêter et retirer le certificat de Windows » supprime le certificat.
+fait au démarrage suivant. Le bouton « Retirer le certificat TrafficView de Windows » (⚙ Proxy) supprime le certificat.
 
 **Ce qui n'est pas déchiffré :**
 - les applis qui ignorent le proxy Windows (certains jeux, services système, applis en Java ou Go…) ;
