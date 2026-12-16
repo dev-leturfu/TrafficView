@@ -4,6 +4,17 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.0
+
+- **Nouvelles sources** : import d'un fichier **PCAP / PCAPNG**, réception des flux **IPFIX / NetFlow** d'un routeur, et choix de la **carte réseau** à écouter.
+- **Réseau local** : nouvel onglet qui repère les appareils du réseau (nom, fabricant, adresse).
+- **Favoris ☆** sur les applications et les hôtes, **listes noires d'IP ⛔** avec alerte, et plusieurs **thèmes** de couleurs.
+- **Vue par destination** dans Applications, **PID copiables**, et **version du protocole** de chaque connexion (TLS 1.3, HTTP/2, QUIC…).
+- **Nouveaux filtres** : réseau IP (`ip:192.168.1.0/24`), port local (`lport:`), port distant (`rport:`), protocole (`proto:`), PID (`pid:`), version (`ver:`). Un terme mal écrit est maintenant signalé sous la barre de filtre.
+- **Plus rapide** : l'écran se rafraîchit 16 fois plus vite, même avec des milliers de requêtes.
+- **Plus pratique** : tout le texte des listes se sélectionne à la souris, sans déborder sur les lignes voisines ; flèches ↑ ↓ pour passer d'une requête à l'autre ; onglet Connexions à côté d'Applications.
+- **Corrections** : le bouton Outils, le dépliage des programmes, le marquage des requêtes, les serveurs injoignables (maintenant affichés avec leur cause) et les préférences de l'interface, désormais retenues.
+
 ## Nouveautés 1.2.0
 
 - **Moins de connexions « Inconnu »** : les connexions très courtes (quelques millisecondes) sont maintenant rattachées au bon programme, grâce au journal réseau de Windows. Celles qui restent inconnues sont réessayées pendant 30 secondes.
@@ -114,7 +125,9 @@ deux groupes, `"guillemets"` pour les espaces, plusieurs valeurs séparées par 
 | `status:` | `404` · `4xx` · `>=400` · `500-599` · `err` (échec réseau) |
 | `size:` `reqsize:` | `size:>100k` · `size:<2mo` · `size:1m-5m` |
 | `dur:` | `dur:>500` (ms) · `dur:>1s` · `dur:200ms-2s` |
-| `ip:` `port:` `proto:` | `ip:142.250` · `port:>1024` · `proto:udp` · `proto:dns` |
+| `ip:` `port:` `proto:` | `ip:142.250` · `ip:192.168.1.0/24` (réseau) · `port:>1024` · `proto:udp` · `proto:dns` |
+| `lport:` `rport:` `pid:` | `lport:50014` (port local) · `rport:443` (port distant) · `pid:8412` (n° de processus) |
+| `ver:` | `ver:h2` · `ver:"TLS 1.3"` · `ver:quic` (version du protocole) |
 | `country:` `asn:` | `country:US` (pays du serveur, code ISO) · `asn:google` · `asn:15169` · `asn:AS15169` (hébergeur / n° de système autonome) |
 | `body:` | `body:token` · `body:"user_id"` : cherche dans les corps (requête et réponse, décompressés) et les messages WebSocket |
 | `is:` | `error` · `ok` · `pending` · `tunnel` · `decrypted` · `active` · `closed` · `ipv6` · `h2` · `ws` · `replay` · `modified` (touchée par une règle) · `paused` |
