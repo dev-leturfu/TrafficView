@@ -4,6 +4,11 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.3.7
+
+- **Installation des mises à jour fiable** : le remplacement de l'exécutable échouait parfois (« fichier utilisé par un autre processus »). L'installation attend maintenant la fermeture de l'app avant de remplacer l'exe.
+- **Firefox** : consignes plus claires après « Déchiffrer Firefox » (il suffit de rouvrir Firefox ; « Déchiffrer HTTPS » est dans la fenêtre principale).
+
 ## Nouveautés 1.3.6
 
 - **Firefox : le réglage ne « saute » plus** : le bouton « Déchiffrer Firefox » écrivait le réglage de façon malformée, et Firefox le perdait au redémarrage. C'est corrigé, le réglage tient dans la durée.
