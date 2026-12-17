@@ -4,6 +4,12 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.4.0
+
+- **Catalogue de services et détection de malwares** : la petite liste de ports codée en dur est remplacée par la base officielle IANA (plus de 6000 services), avec des noms clairs pour les ports courants (RDP, PostgreSQL, Redis, SSH…). Surtout, les **ports par défaut de chevaux de Troie et de portes dérobées connus** sont repérés : un badge ⚠ apparaît sur la connexion, et le filtre `is:malware` les isole d'un coup.
+- **Thèmes personnalisés** : en plus des 4 thèmes et de la couleur d'accent, vous choisissez maintenant une **couleur de fond** (sur base sombre ou claire) et toute l'interface s'y accorde — les gris se teintent, tandis que le vert, l'orange et le rouge des alertes restent lisibles.
+- **Anglais en choix de langue** : un sélecteur Français / English dans Outils → Apparence. Toute l'interface est traduite — menus, onglets, bandeaux, réglages, infobulles et les tutoriels d'aide. Le français reste par défaut, le basculement est instantané.
+
 ## Nouveautés 1.3.7
 
 - **Installation des mises à jour fiable** : le remplacement de l'exécutable échouait parfois (« fichier utilisé par un autre processus »). L'installation attend maintenant la fermeture de l'app avant de remplacer l'exe.
@@ -80,6 +86,12 @@ Voir en direct ce que chaque application de Windows envoie et reçoit sur Intern
 ![Assistant BlueStacks — certificat, root et modes de capture](docs/screenshots/bluestacks.png)
 
 ![Mise à jour en un clic depuis l'en-tête — nouveautés, installer et redémarrer](docs/screenshots/update.png)
+
+![Catalogue de services et détection de malwares — noms IANA (RDP, PostgreSQL, Redis…) et badge ⚠ sur un port de cheval de Troie connu](docs/screenshots/services.png)
+
+![Apparence — thèmes, couleur de fond personnalisée, et choix de la langue (Français / English)](docs/screenshots/appearance.png)
+
+![L'interface en anglais](docs/screenshots/english.png)
 
 ## Installer et lancer
 
@@ -166,7 +178,7 @@ deux groupes, `"guillemets"` pour les espaces, plusieurs valeurs séparées par 
 | `ver:` | `ver:h2` · `ver:"TLS 1.3"` · `ver:quic` (version du protocole) |
 | `country:` `asn:` | `country:US` (pays du serveur, code ISO) · `asn:google` · `asn:15169` · `asn:AS15169` (hébergeur / n° de système autonome) |
 | `body:` | `body:token` · `body:"user_id"` : cherche dans les corps (requête et réponse, décompressés) et les messages WebSocket |
-| `is:` | `error` · `ok` · `pending` · `tunnel` · `decrypted` · `active` · `closed` · `ipv6` · `h2` · `ws` · `replay` · `modified` (touchée par une règle) · `paused` |
+| `is:` | `error` · `ok` · `pending` · `tunnel` · `decrypted` · `active` · `closed` · `ipv6` · `h2` · `ws` · `replay` · `modified` (touchée par une règle) · `paused` · `fav` (favori ★) · `lan` (réseau local) · `blacklisted` (liste noire ⛔) · `malware` (port d'un malware connu ⚠) · `pcap` · `ipfix` |
 
 Exemple : `app:chrome host:*.google.com status:>=400 method:POST`. Les raccourcis mitmproxy (`~d`, `~m`, `~c`, `~t`,
 `~a`, `~u`) restent acceptés. Dans l'onglet Applications, un terme de requête (`status:`, `method:`…) garde les
