@@ -4,6 +4,11 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.4.2
+
+- **Bouton Copier dans le détail d'une requête** : un bouton Copier, à côté de la recherche, copie tout le texte de l'onglet affiché — Requête envoyée, Réponse reçue, Hexadécimal ou Jetons.
+- **Sélection à la souris limitée à la case** : en sélectionnant du texte dans le détail puis en glissant jusqu'en bas, la sélection reste dans l'onglet et n'attrape plus la liste des requêtes derrière.
+
 ## Nouveautés 1.4.1
 
 - **Requêtes BlueStacks qui ne s'effacent plus** : lors d'une capture sur une instance Android (très bavarde en connexions), les requêtes déjà déchiffrées pouvaient disparaître de l'écran au bout d'environ une minute. C'est corrigé : l'élagage automatique ne borne plus que la liste des connexions et conserve les requêtes capturées.
