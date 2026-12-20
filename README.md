@@ -4,6 +4,10 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
+## Nouveautés 1.4.1
+
+- **Requêtes BlueStacks qui ne s'effacent plus** : lors d'une capture sur une instance Android (très bavarde en connexions), les requêtes déjà déchiffrées pouvaient disparaître de l'écran au bout d'environ une minute. C'est corrigé : l'élagage automatique ne borne plus que la liste des connexions et conserve les requêtes capturées.
+
 ## Nouveautés 1.4.0
 
 - **Catalogue de services et détection de malwares** : la petite liste de ports codée en dur est remplacée par la base officielle IANA (plus de 6000 services), avec des noms clairs pour les ports courants (RDP, PostgreSQL, Redis, SSH…). Surtout, les **ports par défaut de chevaux de Troie et de portes dérobées connus** sont repérés : un badge ⚠ apparaît sur la connexion, et le filtre `is:malware` les isole d'un coup.
