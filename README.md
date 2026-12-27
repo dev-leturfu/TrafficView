@@ -9,98 +9,49 @@ Voir en direct ce que chaque application de Windows envoie et reçoit sur Intern
 - **Bouton Copier dans le détail d'une requête** : un bouton Copier, à côté de la recherche, copie tout le texte de l'onglet affiché — Requête envoyée, Réponse reçue, Hexadécimal ou Jetons.
 - **Sélection à la souris limitée à la case** : en sélectionnant du texte dans le détail puis en glissant jusqu'en bas, la sélection reste dans l'onglet et n'attrape plus la liste des requêtes derrière.
 
-## Nouveautés 1.4.1
+## Aperçu en images
 
-- **Requêtes BlueStacks qui ne s'effacent plus** : lors d'une capture sur une instance Android (très bavarde en connexions), les requêtes déjà déchiffrées pouvaient disparaître de l'écran au bout d'environ une minute. C'est corrigé : l'élagage automatique ne borne plus que la liste des connexions et conserve les requêtes capturées.
+### Trafic en direct, applications et connexions
 
-## Nouveautés 1.4.0
+![Écran principal de TrafficView](docs/screenshots/main.png)
 
-- **Catalogue de services et détection de malwares** : la petite liste de ports codée en dur est remplacée par la base officielle IANA (plus de 6000 services), avec des noms clairs pour les ports courants (RDP, PostgreSQL, Redis, SSH…). Surtout, les **ports par défaut de chevaux de Troie et de portes dérobées connus** sont repérés : un badge ⚠ apparaît sur la connexion, et le filtre `is:malware` les isole d'un coup.
-- **Thèmes personnalisés** : en plus des 4 thèmes et de la couleur d'accent, vous choisissez maintenant une **couleur de fond** (sur base sombre ou claire) et toute l'interface s'y accorde — les gris se teintent, tandis que le vert, l'orange et le rouge des alertes restent lisibles.
-- **Anglais en choix de langue** : un sélecteur Français / English dans Outils → Apparence. Toute l'interface est traduite — menus, onglets, bandeaux, réglages, infobulles et les tutoriels d'aide. Le français reste par défaut, le basculement est instantané.
+L'écran principal montre le trafic reçu et envoyé des deux dernières minutes, des cartes de synthèse (total reçu / envoyé, débit, nombre d'applications et de connexions) et la liste des applications. Cliquer une application déplie ses connexions, puis leur contenu.
 
-## Nouveautés 1.3.7
+### Toutes les requêtes HTTPS déchiffrées
 
-- **Installation des mises à jour fiable** : le remplacement de l'exécutable échouait parfois (« fichier utilisé par un autre processus »). L'installation attend maintenant la fermeture de l'app avant de remplacer l'exe.
-- **Firefox** : consignes plus claires après « Déchiffrer Firefox » (il suffit de rouvrir Firefox ; « Déchiffrer HTTPS » est dans la fenêtre principale).
+![Liste de toutes les requêtes et détail d'une requête](docs/screenshots/requests.png)
 
-## Nouveautés 1.3.6
+La liste réunit toutes les requêtes, quelle que soit leur source (comme mitmweb) : méthode, hôte, IP du serveur, code de réponse, type, taille et durée. Cliquer une requête ouvre son détail — requête envoyée, réponse reçue (JSON indenté, images), hexadécimal et jetons — avec recherche et bouton Copier par onglet.
 
-- **Firefox : le réglage ne « saute » plus** : le bouton « Déchiffrer Firefox » écrivait le réglage de façon malformée, et Firefox le perdait au redémarrage. C'est corrigé, le réglage tient dans la durée.
-- **Consignes plus claires** : après « Déchiffrer Firefox », pensez à fermer complètement Firefox puis à le rouvrir (il ne lit le réglage qu'au démarrage).
+### Assistant BlueStacks
 
-## Nouveautés 1.3.5
+![Assistant BlueStacks](docs/screenshots/bluestacks.png)
 
-- **Firefox : les sites refusés sont réessayés** : « Déchiffrer Firefox » efface la liste « ne pas déchiffrer », donc un site refusé avant que Firefox soit prêt est de nouveau déchiffré.
+L'assistant installe le certificat système sur une instance Android, gère le root, et propose trois façons de capturer le trafic : proxy classique, mode transparent (iptables) ou interception Frida (anti-épinglage SSL).
 
-## Nouveautés 1.3.4
+### Mise à jour en un clic
 
-- **Déchiffrement de Firefox plus fiable** : le réglage de Firefox n'est plus perdu s'il était ouvert au moment de l'activation, et le bouton « Firefox ✓ » reflète maintenant le vrai état.
+![Panneau de mise à jour depuis l'en-tête](docs/screenshots/update.png)
 
-## Nouveautés 1.3.3
+Depuis l'en-tête, TrafficView recherche la dernière version, affiche ses nouveautés, puis télécharge (vérifié en SHA-256) et installe la mise à jour après votre accord.
 
-- **Assistant BlueStacks plus lisible** : la fenêtre est plus large et les boutons d'action de chaque instance tiennent sur une seule ligne.
-- **Firefox mieux expliqué** : messages guidés après « Installer / Déchiffrer Firefox » et nouvel article d'aide dédié.
+### Catalogue de services et détection de malwares
 
-## Nouveautés 1.3.2
+![Noms de services IANA et badge malware](docs/screenshots/services.png)
 
-- **Déchiffrer Firefox dans BlueStacks** : TrafficView peut maintenant lire le trafic HTTPS de **Firefox** sur une instance Android. Les navigateurs vérifient le certificat dans leur propre moteur ; Firefox est le seul à pouvoir y faire confiance de façon **durable**. L'assistant l'explique (seul Firefox, pas Chrome), propose de **télécharger et installer Firefox** si besoin, puis un bouton **« Déchiffrer Firefox »** fait le reste — ensuite le proxy Android classique suffit.
-- **Fiabilité** : plus de risque de laisser Windows sans Internet à la fermeture, vraie version dans l'export HAR, interception Frida plus robuste.
+Les ports sont nommés d'après la base officielle IANA (RDP, PostgreSQL, Redis, SSH…), et les ports par défaut de chevaux de Troie connus sont repérés par un badge ⚠, isolables avec le filtre `is:malware`.
 
-## Nouveautés 1.3.1
+### Apparence et langue
 
-- **Sessions** : une session rouverte garde les requêtes **épinglées ★** et leurs notes.
-- **Accents** : les sites plus anciens (ISO-8859-1 / Windows-1252) s'affichent correctement au lieu de « caf� », et les adresses encodées (`nom=d%C3%A9mo`) sont décodées à l'écran.
-- **Clavier** : la touche Tab reste dans la fenêtre ouverte, le panneau de détail fermé ne capte plus le focus.
-- **BlueStacks / Frida** : interception plus fiable et journal lisible.
-- **Corrections** : téléchargement d'une mise à jour annulée, axe du graphique vide, « Modifier et renvoyer » avec un accent, détail d'un WebSocket, restauration du proxy Windows à la fermeture.
+![Thèmes, couleur de fond et choix de la langue](docs/screenshots/appearance.png)
 
-## Nouveautés 1.3.0
+Choisissez le thème, la couleur d'accent et une couleur de fond personnalisée, ainsi que la langue de l'interface (Français / English).
 
-- **Nouvelles sources** : import d'un fichier **PCAP / PCAPNG**, réception des flux **IPFIX / NetFlow** d'un routeur, et choix de la **carte réseau** à écouter.
-- **Réseau local** : nouvel onglet qui repère les appareils du réseau (nom, fabricant, adresse).
-- **Favoris ☆** sur les applications et les hôtes, **listes noires d'IP ⛔** avec alerte, et plusieurs **thèmes** de couleurs.
-- **Vue par destination** dans Applications, **PID copiables**, et **version du protocole** de chaque connexion (TLS 1.3, HTTP/2, QUIC…).
-- **Nouveaux filtres** : réseau IP (`ip:192.168.1.0/24`), port local (`lport:`), port distant (`rport:`), protocole (`proto:`), PID (`pid:`), version (`ver:`). Un terme mal écrit est maintenant signalé sous la barre de filtre.
-- **Plus rapide** : l'écran se rafraîchit 16 fois plus vite, même avec des milliers de requêtes.
-- **Plus pratique** : tout le texte des listes se sélectionne à la souris, sans déborder sur les lignes voisines ; flèches ↑ ↓ pour passer d'une requête à l'autre ; onglet Connexions à côté d'Applications.
-- **Corrections** : le bouton Outils, le dépliage des programmes, le marquage des requêtes, les serveurs injoignables (maintenant affichés avec leur cause) et les préférences de l'interface, désormais retenues.
+### L'interface en anglais
 
-## Nouveautés 1.2.0
+![TrafficView en anglais](docs/screenshots/english.png)
 
-- **Moins de connexions « Inconnu »** : les connexions très courtes (quelques millisecondes) sont maintenant rattachées au bon programme, grâce au journal réseau de Windows. Celles qui restent inconnues sont réessayées pendant 30 secondes.
-- **Trafic local (127.0.0.1)** : les échanges entre programmes du même PC (serveurs de développement, API locales, adb, BlueStacks…) sont capturés eux aussi, sous l'appli qui ouvre la connexion. Filtre `ip:127.0.0.1` pour ne voir qu'eux ; réglage dans **Outils → Réseau**.
-- **Icône de mise à jour** dans l'en-tête, avec la version installée : un clic ouvre un panneau qui recherche la dernière version, montre ses nouveautés et l'installe (téléchargement vérifié, progression, annulation possible). Une pastille verte signale une nouvelle version.
-- **Correction** : TrafficView pouvait se figer (« ne répond pas ») peu après le lancement, notamment en cliquant sur la recherche de mise à jour.
-
-## Nouveautés 1.1.2
-
-- **Démarrage rapide** : un guide de première utilisation en 3 étapes (démarrer la capture → déchiffrer le HTTPS → brancher une appli), ouvert au premier lancement et disponible à tout moment via **Fichier → 🚀 Démarrage rapide**.
-- **Assistants ✨ partout** : plus besoin de connaître la syntaxe.
-  - *Assistant de condition* pour composer un filtre (champ → opérateur → valeur, ET/OU, aperçu en direct) — dans la barre de recherche, les règles et les points d'arrêt.
-  - *Assistant d'en-têtes* et *assistant de corps* (JSON ou formulaire, avec Content-Type réglé automatiquement) dans « Modifier et renvoyer », plus un bouton pour **composer** et **copier** une commande cURL.
-  - *Modèles de règles* prêts à l'emploi : bloquer les trackers courants, forcer un User-Agent, ajouter une autorisation, rediriger une API vers localhost, désactiver le cache, autoriser CORS.
-- **Brancher un téléphone / appareil** : un assistant dédié (bouton jaune dans ⚙ Proxy) qui active l'accès réseau en un clic, affiche l'adresse et le port à saisir, et montre un **QR code** pour installer le certificat sur le téléphone.
-- **BlueStacks** : badge d'état de capture par instance, bandeau de diagnostic (déchiffrement / QUIC / certificat / captures), indicateur des composants Frida, bouton pour reprendre le dernier mode, et étiquette du package en mode transparent.
-- **Analyses arrêtées** regroupées dans un panneau repliable (résumé sur une ligne, liste défilante avec recherche, bouton « Tout reprendre »).
-- **Bouton « Tout arrêter »** : quand le déchiffrement est actif, le bouton en haut arrête la capture **et** le déchiffrement, et détache BlueStacks (retour au réseau normal).
-- Divers ajustements d'interface : barre de filtre repositionnée, en-tête rééquilibré, libellés et icônes plus clairs.
-
-## Captures d'écran
-
-![Écran principal — trafic en direct, applications et connexions](docs/screenshots/main.png)
-
-![Toutes les requêtes HTTPS déchiffrées](docs/screenshots/requests.png)
-
-![Assistant BlueStacks — certificat, root et modes de capture](docs/screenshots/bluestacks.png)
-
-![Mise à jour en un clic depuis l'en-tête — nouveautés, installer et redémarrer](docs/screenshots/update.png)
-
-![Catalogue de services et détection de malwares — noms IANA (RDP, PostgreSQL, Redis…) et badge ⚠ sur un port de cheval de Troie connu](docs/screenshots/services.png)
-
-![Apparence — thèmes, couleur de fond personnalisée, et choix de la langue (Français / English)](docs/screenshots/appearance.png)
-
-![L'interface en anglais](docs/screenshots/english.png)
+Toute l'interface est traduite en anglais — menus, onglets, bandeaux, réglages, infobulles et tutoriels d'aide.
 
 ## Installer et lancer
 
