@@ -4,10 +4,9 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Nouveautés 1.4.2
+## Nouveautés 1.4.3
 
-- **Bouton Copier dans le détail d'une requête** : un bouton Copier, à côté de la recherche, copie tout le texte de l'onglet affiché — Requête envoyée, Réponse reçue, Hexadécimal ou Jetons.
-- **Sélection à la souris limitée à la case** : en sélectionnant du texte dans le détail puis en glissant jusqu'en bas, la sélection reste dans l'onglet et n'attrape plus la liste des requêtes derrière.
+- **Récupérer des APK / XAPK depuis BlueStacks** : dans l'assistant BlueStacks, un bouton « 📦 Récupérer des APK… » sur chaque instance démarrée liste les applications installées (cases à cocher, filtre, taille) et les enregistre dans le dossier de votre choix sur le PC. Une appli en un seul morceau donne un `.apk` ; une appli en plusieurs morceaux (split APK) ou avec des données OBB donne un `.xapk` complet, réinstallable sur une autre instance sans passer par le Play Store (avec un installeur comme SAI ou APKPure).
 
 ## Aperçu en images
 
@@ -27,7 +26,7 @@ La liste réunit toutes les requêtes, quelle que soit leur source (comme mitmwe
 
 ![Assistant BlueStacks](docs/screenshots/bluestacks.png)
 
-L'assistant installe le certificat système sur une instance Android, gère le root, et propose trois façons de capturer le trafic : proxy classique, mode transparent (iptables) ou interception Frida (anti-épinglage SSL).
+L'assistant installe le certificat système sur une instance Android, gère le root, et propose trois façons de capturer le trafic : proxy classique, mode transparent (iptables) ou interception Frida (anti-épinglage SSL). Le bouton « 📦 Récupérer des APK… » permet aussi d'enregistrer les applications installées sur le PC, en `.apk` ou en `.xapk` complet.
 
 ### Mise à jour en un clic
 
