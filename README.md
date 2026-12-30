@@ -4,9 +4,9 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Nouveautés 1.4.6
+## Nouveautés 1.4.7
 
-- **Connecter une IA à ton trafic (MCP)** : dans **Outils → 🔌 IA (MCP)**, un petit serveur local laisse une IA (Claude Code, Claude Desktop, ChatGPT) lire les requêtes capturées pour t'aider à les analyser, avec un assistant pas-à-pas. **Tu gardes le contrôle de ce qu'elle voit** : par application (une case regroupe tout BlueStacks), par filtre, et par niveau de détail. Les données sensibles — cookies, jetons, mots de passe, e-mails, téléphones, cartes — sont **masquées par défaut**, dans les en-têtes comme dans les corps. Un bouton génère le fichier de configuration pour Claude Code, les sessions enregistrées peuvent être **chiffrées par un mot de passe**, et le serveur s'arrête à la fermeture de l'application.
+- **Connecter une IA à ton trafic (MCP)** : dans **Outils → 🔌 IA (MCP)**, un petit serveur local laisse une IA (Claude Code, Claude Desktop, ChatGPT) lire les requêtes capturées pour t'aider à les analyser, avec un assistant pas-à-pas. **Tu gardes le contrôle de ce qu'elle voit** : par application (une case regroupe tout BlueStacks), par filtre, et par niveau de détail — et par défaut, l'IA ne voit rien tant que tu n'as rien coché. Les données sensibles — cookies, jetons, mots de passe, e-mails, téléphones, cartes — sont **masquées par défaut**, dans les **corps, les adresses web (URL) et les en-têtes** ; chaque catégorie s'active ou se désactive à part. Un bouton génère le fichier de configuration pour Claude Code, les sessions enregistrées peuvent être **chiffrées par un mot de passe**, et le serveur s'arrête à la fermeture de l'application.
 
 ## Aperçu en images
 
@@ -20,7 +20,7 @@ L'écran principal montre le trafic reçu et envoyé des deux dernières minutes
 
 ![Onglet IA (MCP) : accès par application, masquage des données sensibles, protection par mot de passe](docs/screenshots/mcp.png)
 
-Un serveur **MCP** local permet à une IA (Claude Code, Claude Desktop, ChatGPT) de lire le trafic capturé pour t'aider à l'analyser. Tu décides précisément ce qu'elle voit : coche les **applications** autorisées (une case regroupe tout BlueStacks), ajoute un **filtre**, et choisis le **niveau de détail** (en-têtes, corps). Le masquage des cookies, jetons, mots de passe, e-mails, téléphones et cartes bancaires est **activé par défaut**, dans les en-têtes comme dans les corps, et par défaut l'IA ne voit rien tant que tu n'as rien coché. Un bouton **génère le fichier de configuration** pour Claude Code (aucune commande à taper), les **sessions enregistrées peuvent être chiffrées** par un mot de passe que toi seul connais, et le serveur **s'arrête à la fermeture**. Pour ChatGPT, qui se connecte depuis internet, l'assistant explique le tunnel nécessaire et les précautions.
+Un serveur **MCP** local permet à une IA (Claude Code, Claude Desktop, ChatGPT) de lire le trafic capturé pour t'aider à l'analyser. Tu décides précisément ce qu'elle voit : coche les **applications** autorisées (une case regroupe tout BlueStacks), ajoute un **filtre**, et choisis le **niveau de détail** (en-têtes, corps). Le masquage des cookies, jetons, mots de passe, e-mails, téléphones et cartes bancaires est **activé par défaut**, dans les corps, les adresses web et les en-têtes, et par défaut l'IA ne voit rien tant que tu n'as rien coché. Un bouton **génère le fichier de configuration** pour Claude Code (aucune commande à taper), les **sessions enregistrées peuvent être chiffrées** par un mot de passe que toi seul connais, et le serveur **s'arrête à la fermeture**. Pour ChatGPT, qui se connecte depuis internet, l'assistant explique le tunnel nécessaire et les précautions.
 
 ### Toutes les requêtes HTTPS déchiffrées
 
