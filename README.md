@@ -4,9 +4,9 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Nouveautés 1.4.3
+## Nouveautés 1.4.4
 
-- **Récupérer des APK / XAPK depuis BlueStacks** : dans l'assistant BlueStacks, un bouton « 📦 Récupérer des APK… » sur chaque instance démarrée liste les applications installées (cases à cocher, filtre, taille) et les enregistre dans le dossier de votre choix sur le PC. Une appli en un seul morceau donne un `.apk` ; une appli en plusieurs morceaux (split APK) ou avec des données OBB donne un `.xapk` complet, réinstallable sur une autre instance sans passer par le Play Store (avec un installeur comme SAI ou APKPure).
+- **Installer un APK / XAPK depuis TrafficView** : dans l'assistant BlueStacks, un bouton « 📥 Installer un APK/XAPK… » sur chaque instance démarrée installe un fichier `.apk` ou `.xapk` du PC directement sur l'instance — les morceaux d'un `.xapk` sont assemblés et ses OBB copiés au bon endroit, sans SAI ni APKPure. Combiné à « Récupérer des APK », on déplace ainsi une application d'une instance à l'autre sans passer par le Play Store.
 
 ## Aperçu en images
 
@@ -26,7 +26,7 @@ La liste réunit toutes les requêtes, quelle que soit leur source (comme mitmwe
 
 ![Assistant BlueStacks](docs/screenshots/bluestacks.png)
 
-L'assistant installe le certificat système sur une instance Android, gère le root, et propose trois façons de capturer le trafic : proxy classique, mode transparent (iptables) ou interception Frida (anti-épinglage SSL). Le bouton « 📦 Récupérer des APK… » permet aussi d'enregistrer les applications installées sur le PC, en `.apk` ou en `.xapk` complet.
+L'assistant installe le certificat système sur une instance Android, gère le root, et propose trois façons de capturer le trafic : proxy classique, mode transparent (iptables) ou interception Frida (anti-épinglage SSL). Le bouton « 📦 Récupérer des APK… » permet aussi d'enregistrer les applications installées sur le PC, en `.apk` ou en `.xapk` complet, et « 📥 Installer un APK/XAPK… » de réinstaller un tel fichier sur une instance — sans SAI ni APKPure.
 
 ### Mise à jour en un clic
 
