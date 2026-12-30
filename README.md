@@ -4,9 +4,9 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Nouveautés 1.4.5
+## Nouveautés 1.4.6
 
-- **Gérer les APK / XAPK de BlueStacks** : dans l'assistant BlueStacks, un bouton « 📦 Gérer APK/XAPK » (sur chaque instance démarrée) ouvre une fenêtre à deux onglets — **Télécharger** une application installée vers le PC (en `.apk` ou `.xapk` complet), ou **Installer** un `.apk`/`.xapk` du PC sur l'instance (morceaux et données OBB assemblés automatiquement). De quoi déplacer une application d'une instance à l'autre sans passer par le Play Store ni outil externe. L'assistant explique aussi les trois modes de capture (proxy, transparent, interception).
+- **Connecter une IA à ton trafic (MCP)** : dans **Outils → 🔌 IA (MCP)**, un petit serveur local laisse une IA (Claude Code, Claude Desktop, ChatGPT) lire les requêtes capturées pour t'aider à les analyser, avec un assistant pas-à-pas. **Tu gardes le contrôle de ce qu'elle voit** : par application (une case regroupe tout BlueStacks), par filtre, et par niveau de détail. Les données sensibles — cookies, jetons, mots de passe, e-mails, téléphones, cartes — sont **masquées par défaut**, dans les en-têtes comme dans les corps. Un bouton génère le fichier de configuration pour Claude Code, les sessions enregistrées peuvent être **chiffrées par un mot de passe**, et le serveur s'arrête à la fermeture de l'application.
 
 ## Aperçu en images
 
@@ -15,6 +15,12 @@ Voir en direct ce que chaque application de Windows envoie et reçoit sur Intern
 ![Écran principal de TrafficView](docs/screenshots/main.png)
 
 L'écran principal montre le trafic reçu et envoyé des deux dernières minutes, des cartes de synthèse (total reçu / envoyé, débit, nombre d'applications et de connexions) et la liste des applications. Cliquer une application déplie ses connexions, puis leur contenu.
+
+### Connecter une IA à ton trafic (MCP)
+
+![Onglet IA (MCP) : accès par application, masquage des données sensibles, protection par mot de passe](docs/screenshots/mcp.png)
+
+Un serveur **MCP** local permet à une IA (Claude Code, Claude Desktop, ChatGPT) de lire le trafic capturé pour t'aider à l'analyser. Tu décides précisément ce qu'elle voit : coche les **applications** autorisées (une case regroupe tout BlueStacks), ajoute un **filtre**, et choisis le **niveau de détail** (en-têtes, corps). Le masquage des cookies, jetons, mots de passe, e-mails, téléphones et cartes bancaires est **activé par défaut**, dans les en-têtes comme dans les corps, et par défaut l'IA ne voit rien tant que tu n'as rien coché. Un bouton **génère le fichier de configuration** pour Claude Code (aucune commande à taper), les **sessions enregistrées peuvent être chiffrées** par un mot de passe que toi seul connais, et le serveur **s'arrête à la fermeture**. Pour ChatGPT, qui se connecte depuis internet, l'assistant explique le tunnel nécessaire et les précautions.
 
 ### Toutes les requêtes HTTPS déchiffrées
 
