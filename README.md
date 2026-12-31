@@ -4,9 +4,12 @@
 
 Voir en direct ce que chaque application de Windows envoie et reçoit sur Internet, y compris le contenu des requêtes HTTPS.
 
-## Nouveautés 1.4.9
+## Nouveautés 1.4.10
 
-- **Connecter une IA à ton trafic (MCP)** : dans **Outils → 🔌 IA (MCP)**, un petit serveur local laisse une IA (Claude Code, Claude Desktop, ChatGPT) lire les requêtes capturées pour t'aider à les analyser, avec un assistant pas-à-pas. **Tu gardes le contrôle de ce qu'elle voit** : par application (une case regroupe tout BlueStacks), par filtre, et par niveau de détail — et par défaut, l'IA ne voit rien tant que tu n'as rien coché. Les données sensibles — cookies, jetons, mots de passe, e-mails, téléphones, cartes — sont **masquées par défaut** (best-effort), dans les **corps, les adresses web et les en-têtes**, **y compris quand elles sont encodées dans une URL** ; chaque catégorie s'active ou se désactive à part. Un bouton génère le fichier de configuration pour Claude Code, les sessions enregistrées peuvent être **chiffrées par un mot de passe**, et le serveur s'arrête à la fermeture de l'application.
+- **Export d'applis compatible BlueStacks** : les fichiers `.xapk` exportés depuis l'assistant BlueStacks s'importent maintenant par simple glisser-déposer dans BlueStacks, comme ceux d'APKPure — fini le message « cette application n'a pas pu être installée ».
+- **Nom du fichier au choix** : à l'export d'une appli, tu peux donner le nom que tu veux au fichier (le nom du paquet reste proposé par défaut).
+- **Barre de progression détaillée** : pendant l'export, la barre avance au rythme du téléchargement puis de l'assemblage du fichier — tu vois tout de suite que ça travaille et où ça en est.
+- **Dossier d'export mémorisé** : le dossier choisi une première fois est réutilisé automatiquement ensuite, et reste modifiable à tout moment.
 
 ## Aperçu en images
 
